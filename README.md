@@ -34,10 +34,6 @@ Prerequisites
 Python 3.9 or higher
 
 
-# Clone repository
-git clone https://github.com/yourusername/DES-QSPR-Pipeline.git
-cd DES-QSPR-Pipeline
-
 # Install Python dependencies
 pip install -r requirements.txt
 
